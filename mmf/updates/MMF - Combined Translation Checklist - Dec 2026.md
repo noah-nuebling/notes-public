@@ -21,14 +21,18 @@ Preparation
         xxx
 
     TranslationSubmissionsList (for copy-pasting below)
-        <fill in or whatever, Issue, Email, Pull Requests>
+        hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
+        ar by @HamadAlenezi
+        ru by @rfeskov
+
         
     LocaleList (for copy-pasting below)
-        - [xxx] Locale 1
-        - [xxx] Locale 2
-    
+        - [ ] hu
+        - [ ] ar
+        - [ ] ru
+
     LocaleListCommaSeparated (for copy-pasting below)
-        xx,yy
+        hu,ar,ru
 
 Update:
     Add locale requests: [Oct 2026]
