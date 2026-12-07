@@ -21,9 +21,9 @@ Preparation
         - [xxx] xxx
 
     TranslationSubmissionsList (for copy-pasting below)
-        - [ ] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
-        - [ ] ar by @HamadAlenezi
-        - [ ] ru by @rfeskov
+        - [xxx] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
+        - [xxx] ar by @HamadAlenezi
+        - [xxx] ru by @rfeskov
 
     LocaleListCommaSeparated (for copy-pasting below)
         hu,ar,ru
@@ -51,7 +51,6 @@ Update:
                 2. For newly-non-empty locales: 
                    1. Update func applyHardcodedTabWidth(), and maybe run the app. (Minimal review so we can do this regularly) [Sep 2026]
                    2. Update InformationDensity.md and LocalizationUtility.m > informationDensity
-                - [ ] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
                 - [ ] ar by @HamadAlenezi
                 - [ ] ru by @rfeskov
 
