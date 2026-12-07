@@ -22,10 +22,6 @@ Preparation
 
     TranslationSubmissionsList (for copy-pasting below)
         <fill in or whatever, Issue, Email, Pull Requests>
-        
-    LocaleList (for copy-pasting below)
-        - [xxx] Locale 1
-        - [xxx] Locale 2
     
     LocaleListCommaSeparated (for copy-pasting below)
         xx,yy
@@ -40,9 +36,9 @@ Update:
                 3. Add locale in  mac-mouse-fix-website Xcode project
         For each new locales: (only empty) (For non-empty do the rest of the update steps normally instead, note the `newly-non-empty` steps)
             Regenerate things: (Selected steps from below, skip rest) [Oct 2026]
-                1. `Rebuild markdown`           (see below [Oct 2026]) (Omit `--take-screenshots-for-locales` - it'll take (unused) screenshots for empty locales [Oct 2026])
-                2. `Update website`             (see below [Oct 2026])
-                3. `Update Translation Guide`   (see below [Oct 2026])
+                4. `Rebuild markdown`           (see below [Oct 2026]) (Omit `--take-screenshots-for-locales` - it'll take (unused) screenshots for empty locales [Oct 2026])
+                5. `Update website`             (see below [Oct 2026])
+                6. `Update Translation Guide`   (see below [Oct 2026])
         <LocaleAdditionRequests>
 
     Mac Mouse Fix.xcloc
