@@ -52,23 +52,23 @@ Update:
                    1. Update func applyHardcodedTabWidth(), and maybe run the app. (Minimal review so we can do this regularly) [Sep 2026]
                    2. Update InformationDensity.md and LocalizationUtility.m > informationDensity
                 - [x] ar by @HamadAlenezi
-                - [ ] ru by @rfeskov
+                - [x] ru by @rfeskov
 
         - Add credits to the Acknowledgements
             Steps:
                 1. Add credits to 
                 Markdown/Templates/Acknowledgements.md
-                   - [ ] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
-                   - [ ] ar by @HamadAlenezi
-                   - [ ] ru by @rfeskov
+                   - [x] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
+                   - [x] ar by @HamadAlenezi
+                   - [x] ru by @rfeskov
                 2. >>> ./run syncstrings (Updates .xcstrings)
                 3. Update the translations via Claude Code:
                     Claude Code prompt:
-                    The translator credits at Markdown/Templates/Acknowledgements.md have been updated. To stop `./run build-markdown` from failing, the []({urls}) need to match in all languages. Please go to Acknowledgements.xcstrings, update all the translations (following existing style if possible) and set their "state" to "translated".
+                        The translator credits at Markdown/Templates/Acknowledgements.md have been updated. To stop `./run build-markdown` from failing, the []({urls}) need to match in all languages. Please go to Acknowledgements.xcstrings, update all the translations (following existing style if possible) and set their "state" to "translated".
 
     Markdown files:
-        - [ ] Rebuild markdown & take screenshots
-            >>> ./run build-markdown --document '.*(?<!Acknowledgements\.md)$' --recycle-screenshots --take-screenshots-for-locales [all|hu,ar,ru]
+        - [x] Rebuild markdown & take screenshots
+            >>> ./run build-markdown --document '.*(?<!Acknowledgements\.md)$' --recycle-screenshots --take-screenshots-for-locales [all|ar,ru]
                 (This runs `testTakeScreenshots_Documentation`)
                 (Background: We skip Acknowledgements.md since we don't want to wait for Gumroad data downloads – The GitHub Actions runner will later regenerate Acknowledgements.md with the latest data)
 
