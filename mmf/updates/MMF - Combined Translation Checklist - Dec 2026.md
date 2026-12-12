@@ -81,11 +81,11 @@ Update:
 
         - Update website
             Steps:
-            - [ ] >>> pnpm dev (review, I guess)
-            - [ ] >>> pnpm upload
+            - [x] >>> pnpm dev (review, I guess)
+            - [x] >>> pnpm upload
                 
     update-feed branch
-        Add newly-non-empty locales at generate_releases.py > locales
+        - [x] Add newly-non-empty locales at generate_releases.py > locales
 
     Update Translation Guide
         >>> export GH_API_KEY=github_pat_11AJ...

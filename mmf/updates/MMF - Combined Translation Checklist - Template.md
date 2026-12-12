@@ -79,7 +79,7 @@ Update:
             - [ ] >>> pnpm upload
                 
     update-feed branch
-        Add newly-non-empty locales at generate_releases.py > locales
+        - [ ] Add newly-non-empty locales at generate_releases.py > locales
 
     Update Translation Guide
         >>> export GH_API_KEY=github_pat_11AJ...
