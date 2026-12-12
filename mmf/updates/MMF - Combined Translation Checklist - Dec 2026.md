@@ -75,10 +75,9 @@ Update:
     Mac Mouse Fix Website.xcloc
 
         - Import .xcloc files
-            >>> z mac-mouse-fix-website; ./run importstrings                    --xcloc-path '/Users/Noah/Downloads/XXX/Mac Mouse Fix Website.xcloc'
-                - [ ] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
-                - [ ] ar by @HamadAlenezi
-                - [ ] ru by @rfeskov
+            >>> z mac-mouse-fix-website; ./run importstrings --xcloc-path '/Users/Noah/Downloads/XXX/Mac Mouse Fix Website.xcloc'
+                - [x] hu by Tamás (Website) message:<E62DFE34-F149-4872-854B-916FE72E4A1B@icloud.com>
+                - [x] ar by @HamadAlenezi
 
         - Update website
             Steps:
