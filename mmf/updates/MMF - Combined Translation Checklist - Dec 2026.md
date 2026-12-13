@@ -95,7 +95,7 @@ Update:
             - (Note: If this gets annoying, look into automating with GitHub Actions runner.)
 
 Post reply at https://github.com/noah-nuebling/mac-mouse-fix/issues/1638
-    - [ ] Export app
+    - [x] Export app
         - Add suffix to version like `[Oct 2026]`
         - Choose 'App - Release' scheme, and 'Any Mac', then Archive > Organizer > Distribute App > Export Notarized App
     - [ ] Reply
