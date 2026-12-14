@@ -49,6 +49,7 @@ Update:
                 2. For newly-non-empty locales: 
                    1. Update func applyHardcodedTabWidth(), and maybe run the app. (Minimal review so we can do this regularly) [Sep 2026]
                    2. Update InformationDensity.md and LocalizationUtility.m > informationDensity
+                   3. When adding/updating RTL language - Ask Claude to insert rtl stuff into the markdown translations (See `_buildmd.py` > `&rlm;` [Dec 2026])
                 <TranslationSubmissionsList>
 
         - Add credits to the Acknowledgements
